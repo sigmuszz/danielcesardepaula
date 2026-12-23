@@ -61,7 +61,7 @@ section{padding-block:clamp(56px,8vw,112px)}
 .slots{display:grid;gap:12px;align-content:start}
 .exp{list-style:none}.exp li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding-block:20px;border-top:1px solid var(--line);color:var(--soft)}.exp li:last-child{border-bottom:1px solid var(--line)}.exp b{display:block;color:var(--ink);font-weight:600;font-size:20px;letter-spacing:-.01em;line-height:1.25;margin-bottom:4px}
 .slot{border:2px dashed currentColor;border-radius:16px;padding:14px 18px}.slot b{font-weight:600;display:block}
-.arts{list-style:none;border-top:3px solid var(--ink)}.arts a{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:6px clamp(24px,5vw,80px);padding-block:22px;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}.arts b{font-weight:600;font-size:24px;letter-spacing:-.02em;line-height:1.2}.arts span{color:var(--soft)}.arts a:hover b{text-decoration:underline;text-decoration-thickness:2px}
+.dois{display:flex;flex-wrap:wrap;gap:10px}.btn.vz{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.vz:hover{background:var(--y);color:var(--k);box-shadow:none}.arts{list-style:none;border-top:3px solid var(--ink)}.arts a{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:6px clamp(24px,5vw,80px);padding-block:22px;border-bottom:1px solid var(--line);text-decoration:none;align-items:baseline}.arts b{font-weight:600;font-size:24px;letter-spacing:-.02em;line-height:1.2}.arts span{color:var(--soft)}.arts a:hover b{text-decoration:underline;text-decoration-thickness:2px}
 .cta{background:var(--y);color:var(--k)}
 .cta .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(24px,5vw,80px)}
 .cta ul{margin-top:22px;padding-left:20px;font-size:19px}.cta li{margin-bottom:6px}
@@ -81,14 +81,14 @@ footer{padding-block:26px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;
 <body>
 <header><div class="in">
  <a class="logo" href="#inicio"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#ffd02e"/><path d="M15 4v6M15 20v6M4 15h6M20 15h6" stroke="#16181b" stroke-width="4"/><circle cx="15" cy="15" r="5.5" fill="none" stroke="#16181b" stroke-width="3.5"/></svg>Daniel César de Paula</a>
- <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#lei">Quando precisa</a><a href="blog/">Artigos</a><a href="#sobre">Sobre</a><a class="btn" href="#contato">Contato</a></nav>
+ <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#lei">Quando precisa</a><a href="portfolio/">Portfólio</a><a href="blog/">Artigos</a><a href="#sobre">Sobre</a><a class="btn" href="#contato">Contato</a></nav>
 </div></header>
 
 <main id="inicio">
 <div class="in">
  <div class="hero">
   <h1>Projetos viários e mobilidade, do desenho à rua</h1>
-  <div><p>Sinalização, geometria, análise de loteamento e estudos de trânsito para quem vai construir, aprovar ou mexer na via.</p><a class="btn" href="#servicos">Ver os serviços</a></div>
+  <div><p>Sinalização, geometria, análise de loteamento e estudos de trânsito para quem vai construir, aprovar ou mexer na via.</p><div class="dois"><a class="btn" href="portfolio/">Ver o portfólio</a><a class="btn vz" href="#servicos">Serviços</a></div></div>
  </div>
  <div class="cmp" id="cmp">
   <svg class="s" id="proj" viewBox="0 0 1240 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
@@ -173,7 +173,7 @@ footer{padding-block:26px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;
  <div><h2>Conte o que você vai fazer</h2><ul><li>Endereço ou ponto no mapa</li><li>O que vai ser construído, fechado ou sinalizado</li><li>Planta ou projeto, se já tiver</li><li>Data em que precisa</li></ul></div>
  <div id="canais"></div>
 </div></section>
-<footer><div class="in"><span>Daniel César de Paula, projetos viários e mobilidade</span><a href="blog/">Artigos</a><a href="#inicio">Voltar ao início</a></div></footer>
+<footer><div class="in"><span>Daniel César de Paula, projetos viários e mobilidade</span><a href="portfolio/">Portfólio</a><a href="blog/">Artigos</a><a href="#inicio">Voltar ao início</a></div></footer>
 
 <script>
 {
